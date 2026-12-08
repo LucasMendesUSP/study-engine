@@ -1,0 +1,242 @@
+[
+  {
+    "id": "mock-01",
+    "subjectId": "mod_alpha",
+    "topicId": "topico_sistemas",
+    "difficulty": 1,
+    "estimatedSeconds": 45,
+    "requiresCalculation": false,
+    "statement": "Em um duto de seção variável com fluido incompressível em regime permanente, o que acontece com a velocidade média $v$ quando a área transversal $A$ diminui?",
+    "media": {
+      "type": "none"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "A velocidade aumenta proporcionalmente para manter a vazão $Q$ constante.",
+        "wrongExplanation": null
+      },
+      {
+        "id": "b",
+        "text": "A velocidade diminui junto com a área por causa do estreitamento.",
+        "wrongExplanation": "Se área e velocidade diminuíssem ao mesmo tempo, o produto $A \\cdot v$ cairia e violaria a conservação de massa em regime permanente."
+      },
+      {
+        "id": "c",
+        "text": "A velocidade permanece idêntica em qualquer ponto do duto.",
+        "wrongExplanation": "A velocidade só é constante quando a área transversal não varia; mudar $A$ exige ajuste em $v$."
+      },
+      {
+        "id": "d",
+        "text": "A vazão volumétrica $Q$ zera no trecho mais estreito.",
+        "wrongExplanation": "Estreitar a seção sem obstrução total não interrompe o escoamento nem anula a vazão."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": {
+      "summary": "Pela equação da continuidade $A_1 v_1 = A_2 v_2$, para um fluido incompressível em regime permanente a vazão $Q$ é constante; logo, reduzir $A$ obriga $v$ a aumentar inversamente. As demais opções violam a conservação de massa ou confundem estreitamento com bloqueio total.",
+      "referenceNote": "Template Mock — Sistemas e Fluxo"
+    }
+  },
+  {
+    "id": "mock-02",
+    "subjectId": "mod_beta",
+    "topicId": "topico_equilibrio",
+    "difficulty": 1,
+    "estimatedSeconds": 60,
+    "requiresCalculation": false,
+    "statement": "Considere o sistema em equilíbrio dinâmico $\\ce{A + B <=> C + D}$. Se adicionarmos uma quantidade extra do reagente $\\text{A}$ mantendo a temperatura constante, qual é a resposta imediata do sistema?",
+    "media": {
+      "type": "mermaid",
+      "payload": "flowchart LR\n  A[Excesso de A] --> B[Sistema Perturbado]\n  B --> C[Reajuste das Taxas]"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "O equilíbrio desloca-se para a formação de $\\text{C}$ e $\\text{D}$, consumindo parte do excesso.",
+        "wrongExplanation": null
+      },
+      {
+        "id": "b",
+        "text": "O equilíbrio desloca-se para a esquerda, gerando ainda mais $\\text{A}$ e $\\text{B}$.",
+        "wrongExplanation": "Deslocar para a esquerda amplificaria a perturbação inicial em vez de atenuá-la, contrariando o princípio de Le Chatelier."
+      },
+      {
+        "id": "c",
+        "text": "A constante $K_{eq}$ dobra imediatamente para absorver o excesso.",
+        "wrongExplanation": "A constante de equilíbrio $K_{eq}$ depende apenas da temperatura; alterar concentrações não muda o valor de $K_{eq}$."
+      },
+      {
+        "id": "d",
+        "text": "Nenhuma reação ocorre porque o sistema já estava em equilíbrio.",
+        "wrongExplanation": "Adicionar um reagente quebra a igualdade temporária das taxas direta e inversa, forçando um novo ajuste."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": {
+      "summary": "Pelo princípio de Le Chatelier, o excesso de $\\text{A}$ aumenta a taxa da reação direta, deslocando o equilíbrio para os produtos $\\text{C}$ e $\\text{D}$ até restabelecer a razão $K_{eq}$. Como a temperatura não variou, $K_{eq}$ permanece constante, descartando a opção que prevê mudança em $K_{eq}$.",
+      "referenceNote": "Template Mock — Equilíbrio Químico"
+    }
+  },
+  {
+    "id": "mock-03",
+    "subjectId": "mod_gamma",
+    "topicId": "topico_cinetica",
+    "difficulty": 2,
+    "estimatedSeconds": 90,
+    "requiresCalculation": true,
+    "statement": "Uma substância segue decaimento de primeira ordem com concentração inicial $C_0 = 80\\text{ mg/L}$ e meia-vida $t_{1/2} = 4\\text{ h}$. Qual será a concentração após $12\\text{ h}$?",
+    "media": {
+      "type": "chart",
+      "chartKind": "line",
+      "xLabel": "Tempo (h)",
+      "yLabel": "Concentração (mg/L)",
+      "seriesName": "Decaimento",
+      "data": [
+        { "x": 0, "y": 80 },
+        { "x": 4, "y": 40 },
+        { "x": 8, "y": 20 }
+      ],
+      "caption": "Evolução nos dois primeiros intervalos de meia-vida"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "$10\\text{ mg/L}$",
+        "wrongExplanation": null
+      },
+      {
+        "id": "b",
+        "text": "$20\\text{ mg/L}$",
+        "wrongExplanation": "Esse valor corresponde a apenas $2$ meias-vidas ($8\\text{ h}$); verifique quantos intervalos completos de $4\\text{ h}$ cabem em $12\\text{ h}$."
+      },
+      {
+        "id": "c",
+        "text": "$0\\text{ mg/L}$",
+        "wrongExplanation": "O decaimento exponencial reduz a fração pela metade a cada intervalo, aproximando-se assintoticamente de zero sem zerar de forma linear."
+      },
+      {
+        "id": "d",
+        "text": "$26{,}7\\text{ mg/L}$",
+        "wrongExplanation": "Dividir $C_0$ diretamente pelo número de intervalos ($80/3$) trata o fenômeno como proporcionalidade inversa, não como potência $(1/2)^n$."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": {
+      "summary": "Em $12\\text{ h}$ ocorrem $n = 12/4 = 3$ meias-vidas. Assim, $C(12) = 80 \\cdot (1/2)^3 = 80 / 8 = 10\\text{ mg/L}$. Os demais valores cometem erros típicos: usar $n=2$, supor queda linear até zero ou dividir diretamente por $3$.",
+      "referenceNote": "Template Mock — Cinética de Primeira Ordem"
+    }
+  },
+  {
+    "id": "mock-04",
+    "subjectId": "mod_beta",
+    "topicId": "topico_equilibrio",
+    "difficulty": 2,
+    "estimatedSeconds": 90,
+    "requiresCalculation": true,
+    "statement": "Uma solução aquosa ácida tem sua concentração de íons $[\\text{H}^+]$ reduzida de $10^{-3}\\text{ mol/L}$ para $10^{-5}\\text{ mol/L}$ por diluição. Qual é a variação observada no $\\text{pH}$?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O $\\text{pH}$ sobe de $3$ para $5$.",
+        "wrongExplanation": null
+      },
+      {
+        "id": "b",
+        "text": "O $\\text{pH}$ cai de $5$ para $3$.",
+        "wrongExplanation": "Diluir reduz a acidez ($[\\text{H}^+]$ diminui); como a definição traz um sinal negativo em $-\\log_{10}$, menor concentração implica valor numérico maior na escala."
+      },
+      {
+        "id": "c",
+        "text": "O $\\text{pH}$ aumenta em um fator de $100\\times$.",
+        "wrongExplanation": "A concentração caiu por um fator de $100\\times$, mas a escala de $\\text{pH}$ aplica o logaritmo de base $10$, transformando fatores multiplicativos em somas."
+      },
+      {
+        "id": "d",
+        "text": "O $\\text{pH}$ sobe de $3$ para $4$.",
+        "wrongExplanation": "Uma variação de apenas $1$ unidade na escala corresponde a um fator de $10\\times$, enquanto a mudança de $10^{-3}$ para $10^{-5}$ equivale a duas ordens de grandeza."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": {
+      "summary": "Aplicando $\\text{pH} = -\\log_{10}[\\text{H}^+]$, temos $\\text{pH}_1 = -\\log_{10}(10^{-3}) = 3$ e $\\text{pH}_2 = -\\log_{10}(10^{-5}) = 5$. As incorretas invertem o sinal do logaritmo, confundem fator linear com escala logarítmica ou subestimam a ordem de grandeza.",
+      "referenceNote": "Template Mock — Escala de pH"
+    }
+  },
+  {
+    "id": "mock-05",
+    "subjectId": "mod_alpha",
+    "topicId": "topico_sistemas",
+    "difficulty": 3,
+    "estimatedSeconds": 120,
+    "requiresCalculation": true,
+    "statement": "Em um conduto cilíndrico ideal, o fluido entra em uma seção de área $A_1 = 6\\text{ cm}^2$ com velocidade $v_1 = 2\\text{ cm/s}$ e passa para um trecho reduzido de área $A_2 = 1{,}5\\text{ cm}^2$. Qual é a velocidade $v_2$ no trecho reduzido?",
+    "options": [
+      {
+        "id": "a",
+        "text": "$8\\text{ cm/s}$",
+        "wrongExplanation": null
+      },
+      {
+        "id": "b",
+        "text": "$0{,}5\\text{ cm/s}$",
+        "wrongExplanation": "Esse resultado surge ao inverter a razão das áreas ($1{,}5 / 6$), o que diminuiria a velocidade justamente onde o conduto ficou mais estreito."
+      },
+      {
+        "id": "c",
+        "text": "$4\\text{ cm/s}$",
+        "wrongExplanation": "A razão entre as áreas $6 / 1{,}5$ não vale $2$; recalcule quantas vezes $1{,}5$ cabe em $6$ antes de multiplicar por $v_1$."
+      },
+      {
+        "id": "d",
+        "text": "$12\\text{ cm/s}$",
+        "wrongExplanation": "$12\\text{ cm}^3/\\text{s}$ é o valor da vazão $Q = A_1 v_1$, mas ainda falta dividir pela nova área $A_2$ para isolar $v_2$."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": {
+      "summary": "Pela conservação da vazão $A_1 v_1 = A_2 v_2$, obtemos $Q = 6 \\cdot 2 = 12\\text{ cm}^3/\\text{s}$ e $v_2 = 12 / 1{,}5 = 8\\text{ cm/s}$. As outras alternativas param no cálculo de $Q$, erram a razão $6/1{,}5 = 4$ ou invertem a proporção.",
+      "referenceNote": "Template Mock — Continuidade"
+    }
+  },
+  {
+    "id": "mock-06",
+    "subjectId": "mod_gamma",
+    "topicId": "topico_cinetica",
+    "difficulty": 3,
+    "estimatedSeconds": 100,
+    "requiresCalculation": false,
+    "statement": "Dois compostos X e Y sofrem decaimento de primeira ordem com constantes $k_X = 2 k_Y$. Comparando suas meias-vidas $t_{1/2}$ e a dependência em relação à dose inicial $C_0$, qual afirmação descreve corretamente o sistema?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A meia-vida de X é metade da meia-vida de Y, e ambas independem da dose inicial $C_0$.",
+        "wrongExplanation": null
+      },
+      {
+        "id": "b",
+        "text": "A meia-vida de X é o dobro da de Y porque $k_X$ é duas vezes maior.",
+        "wrongExplanation": "Na relação $t_{1/2} = \\ln(2)/k$, a constante $k$ está no denominador: uma constante maior acelera a eliminação, não a prolonga."
+      },
+      {
+        "id": "c",
+        "text": "Dobrar a dose inicial $C_0$ dobra a meia-vida de ambos os compostos.",
+        "wrongExplanation": "No decaimento de primeira ordem, a taxa de queda é proporcional à quantidade presente, cancelando $C_0$ no cálculo de $t_{1/2}$."
+      },
+      {
+        "id": "d",
+        "text": "As meias-vidas são iguais porque $\\ln(2)$ é uma constante universal.",
+        "wrongExplanation": "Embora o numerador $\\ln(2)$ seja fixo, cada composto possui seu próprio valor de $k$ no denominador."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctExplanation": {
+      "summary": "Como $t_{1/2} = \\ln(2)/k$, dobrar $k$ reduz $t_{1/2}$ pela metade, e o termo $C_0$ não aparece na expressão. As incorretas assumem proporcionalidade direta com $k$, dependência com $C_0$ ou ignoram o denominador.",
+      "visual": {
+        "type": "mermaid",
+        "payload": "flowchart LR\n  A[Constante k maior] --> B[Eliminacao mais rapida]\n  B --> C[Meia-vida menor]"
+      },
+      "referenceNote": "Template Mock — Análise Paramétrica"
+    }
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "topico_sistemas": {
+    "topicId": "topico_sistemas",
+    "subjectId": "mod_alpha",
+    "topicTitle": "Fluxo e Transporte em Sistemas",
+    "formulas": [
+      {
+        "label": "Primeira Lei de Fick (Difusão)",
+        "latex": "J = -D \\frac{\\Delta C}{\\Delta x}",
+        "variablesNote": "J: fluxo, D: coeficiente de difusão, ΔC/Δx: gradiente de concentração"
+      },
+      {
+        "label": "Equação da Continuidade (Vazão)",
+        "latex": "Q = A \\cdot v",
+        "variablesNote": "Q: vazão volumétrica, A: área transversal, v: velocidade média"
+      },
+      {
+        "label": "Conservação de Vazão",
+        "latex": "A_1 v_1 = A_2 v_2",
+        "variablesNote": "Válida para fluido incompressível em regime permanente"
+      }
+    ]
+  },
+  "topico_equilibrio": {
+    "topicId": "topico_equilibrio",
+    "subjectId": "mod_beta",
+    "topicTitle": "Equilíbrio Reversível e Escala Logarítmica",
+    "formulas": [
+      {
+        "label": "Reação Reversível Genérica",
+        "latex": "\\ce{A + B <=> C + D}",
+        "variablesNote": "A, B: reagentes; C, D: produtos em equilíbrio dinâmico"
+      },
+      {
+        "label": "Constante de Equilíbrio",
+        "latex": "K_{eq} = \\frac{[\\text{C}][\\text{D}]}{[\\text{A}][\\text{B}]}",
+        "variablesNote": "Concentrações molares no equilíbrio a temperatura constante"
+      },
+      {
+        "label": "Definição de pH",
+        "latex": "\\text{pH} = -\\log_{10}[\\text{H}^+]",
+        "variablesNote": "Escala logarítmica inversa da concentração molar de H+"
+      },
+      {
+        "label": "Diluição de Soluções",
+        "latex": "C_1 V_1 = C_2 V_2",
+        "variablesNote": "C: concentração, V: volume antes e depois da diluição"
+      }
+    ]
+  },
+  "topico_cinetica": {
+    "topicId": "topico_cinetica",
+    "subjectId": "mod_gamma",
+    "topicTitle": "Decaimento Exponencial e Taxas",
+    "formulas": [
+      {
+        "label": "Decaimento de Primeira Ordem",
+        "latex": "C(t) = C_0 \\cdot e^{-k t}",
+        "variablesNote": "C0: valor inicial, k: constante de decaimento, t: tempo"
+      },
+      {
+        "label": "Tempo de Meia-Vida",
+        "latex": "t_{1/2} = \\frac{\\ln(2)}{k}",
+        "variablesNote": "Tempo necessário para a grandeza reduzir à metade"
+      },
+      {
+        "label": "Taxa Média de Variação",
+        "latex": "v_m = \\frac{\\Delta C}{\\Delta t}",
+        "variablesNote": "Variação total dividida pelo intervalo de tempo"
+      }
+    ]
+  }
+}

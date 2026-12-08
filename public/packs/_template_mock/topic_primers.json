@@ -1,0 +1,60 @@
+{
+  "topico_sistemas": {
+    "topicId": "topico_sistemas",
+    "subjectId": "mod_alpha",
+    "title": "Fluxo e Transporte em Sistemas",
+    "practicalIntuition": "Partículas e fluidos sempre respondem a diferenças entre regiões: maior gradiente acelera a difusão, e estreitar um conduto eleva a velocidade para manter a vazão $Q$ constante.",
+    "visual": {
+      "type": "mermaid",
+      "payload": "flowchart LR\n  A[Diferenca de Concentracao] --> B[Gradiente Elevado]\n  B --> C[Fluxo Mais Rapido]\n  D[Reducao da Area] --> E[Aumento da Velocidade]",
+      "caption": "Relação entre geometria, gradiente e fluxo"
+    },
+    "keyAnchors": [
+      "Difusão vai espontaneamente da maior para a menor concentração.",
+      "Em regime contínuo, a vazão $Q = A \\cdot v$ se conserva ao longo do duto.",
+      "Reduzir a área transversal pela metade dobra a velocidade média."
+    ]
+  },
+  "topico_equilibrio": {
+    "topicId": "topico_equilibrio",
+    "subjectId": "mod_beta",
+    "title": "Equilíbrio Reversível e Escala Logarítmica",
+    "practicalIntuition": "Sistemas reversíveis reagem a perturbações compensando o excesso adicionado. Na escala logarítmica, cada unidade inteira de $\\text{pH}$ representa um fator de $10\\times$ na concentração.",
+    "visual": {
+      "type": "mermaid",
+      "payload": "mindmap\n  root((Equilibrio))\n    Perturbacao\n      Aumento de reagente\n      Desloca para produtos\n    Escala pH\n      Logaritmica base 10\n      Menor pH indica mais acidez",
+      "caption": "Mapa mental do equilíbrio dinâmico"
+    },
+    "keyAnchors": [
+      "Equilíbrio dinâmico significa taxas direta e inversa iguais, não concentrações iguais.",
+      "Aumentar um reagente desloca o sistema no sentido de consumi-lo.",
+      "Reduzir o $\\text{pH}$ em $1$ unidade multiplica $[\\text{H}^+]$ por $10$."
+    ]
+  },
+  "topico_cinetica": {
+    "topicId": "topico_cinetica",
+    "subjectId": "mod_gamma",
+    "title": "Decaimento Exponencial e Taxas",
+    "practicalIntuition": "No decaimento de primeira ordem, a queda não é constante em unidades absolutas, mas sim em porcentagem: a cada intervalo $t_{1/2}$, resta exatamente metade da quantidade anterior.",
+    "visual": {
+      "type": "chart",
+      "chartKind": "line",
+      "xLabel": "Meias-vidas",
+      "yLabel": "Fração restante (%)",
+      "seriesName": "C(t) / C0",
+      "data": [
+        { "x": 0, "y": 100 },
+        { "x": 1, "y": 50 },
+        { "x": 2, "y": 25 },
+        { "x": 3, "y": 12.5 },
+        { "x": 4, "y": 6.25 }
+      ],
+      "caption": "Curva típica de decaimento exponencial"
+    },
+    "keyAnchors": [
+      "A meia-vida $t_{1/2}$ independe da concentração inicial $C_0$.",
+      "Após $n$ meias-vidas, a fração restante vale $(1/2)^n$.",
+      "Quanto maior a constante $k$, mais rápido o sistema decai."
+    ]
+  }
+}

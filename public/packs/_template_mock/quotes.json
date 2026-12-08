@@ -1,0 +1,38 @@
+[
+  {
+    "id": "mock-h-01",
+    "order": 0,
+    "placement": "home",
+    "text": "Bloco curto hoje: 10 minutos consistentes vencem qualquer maratona."
+  },
+  {
+    "id": "mock-h-02",
+    "order": 1,
+    "placement": "home",
+    "text": "Cada revisão fortalece as conexões que realmente ficam na memória."
+  },
+  {
+    "id": "mock-h-03",
+    "order": 2,
+    "placement": "home",
+    "text": "Pronto para manter a sequência ativa? Um exercício por vez."
+  },
+  {
+    "id": "mock-e-01",
+    "order": 0,
+    "placement": "end_session",
+    "text": "Bateria concluída. Todo erro corrigido hoje vira acerto automático amanhã."
+  },
+  {
+    "id": "mock-e-02",
+    "order": 1,
+    "placement": "end_session",
+    "text": "Mais um passo fechado na rotina. Descanse a vista ou siga para outro bloco."
+  },
+  {
+    "id": "mock-e-03",
+    "order": 2,
+    "placement": "end_session",
+    "text": "Sequência protegida com sucesso. Consistência no detalhe faz a diferença."
+  }
+]

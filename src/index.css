@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --subject-primary: #0f172a;
+  --subject-surface: #f8fafc;
+  --subject-border: #cbd5e1;
+  --subject-text-on-surface: #0f172a;
+}
+
+@layer base {
+  html,
+  body {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+    overscroll-behavior-y: contain;
+  }
+}
+
+@layer utilities {
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .pt-safe {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+  .px-safe {
+    padding-left: env(safe-area-inset-left, 0px);
+    padding-right: env(safe-area-inset-right, 0px);
+  }
+}

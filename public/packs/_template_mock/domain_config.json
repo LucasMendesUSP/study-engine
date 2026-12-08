@@ -1,0 +1,43 @@
+{
+  "packId": "_template_mock",
+  "version": "1.0.0",
+  "title": "Study Engine (Mock)",
+  "targetSessionSeconds": 600,
+  "timeBudgetSlackFactor": 0.75,
+  "reviewRules": {
+    "microInterval": 5,
+    "macroInterval": 30,
+    "macroBatchSize": 15
+  },
+  "homeAppearance": {
+    "showMotivationalHeader": true,
+    "backgroundImage": null,
+    "backgroundOpacity": 0.15,
+    "backgroundBlendMode": "luminosity",
+    "defaultIncludeCalculations": false,
+    "fallbackEndQuote": "Sessão concluída. Constância constrói domínio."
+  },
+  "subjects": {
+    "mod_alpha": {
+      "name": "Módulo Alpha",
+      "primaryHex": "#0D9488",
+      "surfaceHex": "#F0FDFA",
+      "borderHex": "#99F6E4",
+      "textOnSurfaceHex": "#115E59"
+    },
+    "mod_beta": {
+      "name": "Módulo Beta",
+      "primaryHex": "#7C3AED",
+      "surfaceHex": "#F5F3FF",
+      "borderHex": "#DDD6FE",
+      "textOnSurfaceHex": "#5B21B6"
+    },
+    "mod_gamma": {
+      "name": "Módulo Gamma",
+      "primaryHex": "#0047AB",
+      "surfaceHex": "#EFF6FF",
+      "borderHex": "#BFDBFE",
+      "textOnSurfaceHex": "#1E3A8A"
+    }
+  }
+}

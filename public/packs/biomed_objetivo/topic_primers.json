@@ -1,0 +1,396 @@
+{
+  "bio-citologia-membrana": {
+    "topicId": "bio-citologia-membrana",
+    "subjectId": "biologia",
+    "title": "Citologia e Transporte de Membrana",
+    "practicalIntuition": "A membrana é a película protetora que controla tudo o que entra e sai da célula. Se um soro na veia tiver sal demais ou de menos, os glóbulos vermelhos podem murchar ou estourar rápido.",
+    "visual": {
+      "type": "mermaid",
+      "payload": "flowchart TD\n  M[\"Membrana da Célula\"] --> P[\"Passagem Livre (Sem gastar ATP)\"]\n  M --> A[\"Bomba Ativa (Gasta ATP)\"]\n  M --> V[\"Bolsas / Vesículas (Entrada e saída)\"]\n  P --> O[\"Osmose e Difusão\"]\n  A --> B[\"Bomba Na+/K+\"]\n  V --> L[\"Engolir e Soltar Partículas\"]",
+      "caption": "Caminhos principais para substâncias atravessarem a membrana da célula"
+    },
+    "keyAnchors": [
+      "Na osmose, a água corre sozinha do lado com menos sal (hipotônico) para o lado com mais sal (hipertônico).",
+      "Transporte ativo gasta energia (ATP) para empurrar íons contra a maré. Exemplo: a bomba que joga $3\\,\\text{Na}^+$ fora e puxa $2\\,\\text{K}^+$ dentro.",
+      "Retículo liso produz gorduras e hormônios. Retículo rugoso e complexo de Golgi fabricam, empacotam e enviam proteínas para fora."
+    ]
+  },
+  "bio-metabolismo-energetico": {
+    "topicId": "bio-metabolismo-energetico",
+    "subjectId": "biologia",
+    "title": "Metabolismo Energético (Respiração e Fermentação)",
+    "practicalIntuition": "Suas células tiram energia do açúcar (glicose) usando oxigênio ($\\text{O}_2$) nas mitocôndrias, as usinas da célula. Quando falta ar no esforço intenso, o músculo faz fermentação lática, gera menos energia ($\\text{ATP}$) e acumula lactato.",
+    "visual": {
+      "type": "mermaid",
+      "payload": "flowchart TD\n  G[\"Glicólise (Citosol): 2 ATP\"] --> P[\"Piruvato\"]\n  P -->|\"Com O2\"| K[\"Ciclo de Krebs (Mitocôndria)\"]\n  K --> C[\"Cadeia Respiratória: ~30 ATP\"]\n  P -->|\"Sem O2\"| F[\"Fermentação Lática (Citosol): 0 ATP extra\"]",
+      "caption": "O que acontece com o açúcar quando há ou quando falta oxigênio"
+    },
+    "keyAnchors": [
+      "A glicólise (quebra inicial da glicose) ocorre no líquido da célula (citosol), com ou sem ar. As etapas que rendem mais energia ocorrem na mitocôndria.",
+      "No final da respiração celular, o oxigênio ($\\text{O}_2$) recebe os elétrons que viajaram pela mitocôndria e forma água ($\\text{H}_2\\text{O}$).",
+      "Na fermentação lática, a célula transforma piruvato em lactato para reciclar o $\\text{NAD}^+$ e não deixar a glicólise parar."
+    ]
+  },
+  "bio-genetica-molecular": {
+    "topicId": "bio-genetica-molecular",
+    "subjectId": "biologia",
+    "title": "Genética Básica e Biologia Molecular",
+    "practicalIntuition": "O $\\text{DNA}$ guarda a receita de cada proteína do seu corpo. Trocas pequenas nessa receita ou no jeito de lê-la explicam doenças de família, terapias gênicas e exames como o $\\text{PCR}$.",
+    "visual": {
+      "type": "mermaid",
+      "payload": "flowchart LR\n  DNA[\"DNA (Núcleo)\"] -->|\"Transcrição (Cópia)\"| PRE[\"Pré-RNAm\"]\n  PRE -->|\"Splicing (Corte)\"| MRNA[\"RNAm Pronto\"]\n  MRNA -->|\"Tradução (Ribossomo)\"| PROT[\"Proteína Funcionando\"]\n  MUT[\"Mutação ou Epigenética\"] --> PROT",
+      "caption": "Caminho da receita genética do DNA até a proteína pronta"
+    },
+    "keyAnchors": [
+      "O código genético é universal (lido igual em quase todo ser vivo) e redundante (trincas diferentes podem indicar o mesmo aminoácido).",
+      "Na 1ª Lei de Mendel, os dois genes de cada par (alelos) se separam na hora de formar óvulos ou espermatozoides.",
+      "Para saber a chance de dois eventos independentes acontecerem juntos, basta multiplicar as chances ($P(A \\cap B) = P(A) \\cdot P(B)$)."
+    ]
+  },
+  "bio-fisiologia-humana": {
+    "topicId": "bio-fisiologia-humana",
+    "subjectId": "biologia",
+    "title": "Fisiologia Humana (Circulatório e Imunológico)",
+    "practicalIntuition": "O coração e os vasos levam oxigênio ($\\text{O}_2$) às células e retiram gás carbônico ($\\text{CO}_2$). Já o sistema de defesa usa barreiras rápidas e cria memória duradoura depois de vacinas.",
+    "visual": {
+      "type": "chart",
+      "chartKind": "line",
+      "xLabel": "Tempo após contato (dias)",
+      "yLabel": "Nível de anticorpos (UA)",
+      "seriesName": "Defesa por Anticorpos",
+      "data": [
+        {
+          "x": 0,
+          "y": 2,
+          "label": "1ª dose"
+        },
+        {
+          "x": 7,
+          "y": 15
+        },
+        {
+          "x": 14,
+          "y": 40
+        },
+        {
+          "x": 28,
+          "y": 12,
+          "label": "2ª dose"
+        },
+        {
+          "x": 35,
+          "y": 140
+        },
+        {
+          "x": 42,
+          "y": 180
+        }
+      ],
+      "caption": "Anticorpos sobem devagar na 1ª dose e disparam rápido na 2ª dose (memória)"
+    },
+    "keyAnchors": [
+      "Sístole é quando o coração aperta para empurrar o sangue (ex.: $120\\text{ mmHg}$). Diástole é quando ele relaxa ($80\\text{ mmHg}$).",
+      "Vacinas treinam o corpo a criar memória (imunidade ativa). Soros já trazem anticorpos prontos para emergência (imunidade passiva).",
+      "A maior parte do gás carbônico ($\\text{CO}_2$) viaja dissolvida no sangue na forma de bicarbonato ($\\text{HCO}_3^-$)."
+    ]
+  },
+  "mat-aritmetica-fracoes-decimais": {
+    "topicId": "mat-aritmetica-fracoes-decimais",
+    "subjectId": "matematica",
+    "title": "Aritmética Fundamental, Frações e Números Decimais",
+    "practicalIntuition": "Na rotina de saúde, você parte comprimidos (como $3/4$) e soma volumes pequenos na pipeta (como $0{,}15\\text{ mL}$). Dominar frações e números com vírgula garante doses seguras sem erro no laboratório.",
+    "visual": {
+      "type": "mermaid",
+      "payload": "flowchart LR\n  F[\"Frações\"] -->|\"Igualar embaixo (+ e -)\"| R[\"Resultado certo\"]\n  F -->|\"Inverte 2a para dividir\"| M[\"Multiplica direto\"]\n  D[\"Decimais\"] -->|\"Vírgula embaixo de vírgula (+ e -)\"| R\n  D -->|\"Contar casas (×)\"| M",
+      "caption": "Regras simples para não errar frações e contas com vírgula"
+    },
+    "keyAnchors": [
+      "Para somar ou subtrair frações, iguale primeiro o número de baixo (denominador). Na multiplicação, multiplique o de cima pelo de cima e o de baixo pelo de baixo.",
+      "Dividir por uma fração $\\frac{c}{d}$ é igual a multiplicar por ela invertida ($\\frac{d}{c}$). Por exemplo, dividir por $0{,}5$ dobra o valor.",
+      "Para comparar números com vírgula, complete com zeros à direita até ficarem do mesmo tamanho. Assim fica fácil ver que $0{,}090$ é menor que $0{,}105$."
+    ]
+  },
+  "mat-potenciacao-notacao-unidades": {
+    "topicId": "mat-potenciacao-notacao-unidades",
+    "subjectId": "matematica",
+    "title": "Potenciação, Notação Científica e Conversão de Unidades (SI)",
+    "practicalIntuition": "Laudos de exame vão de milhões de células ($10^6$) até bilionésimos de grama ($10^{-9}\\text{ g}$). Saber pular zeros em potências de $10$ evita errar a dose de um remédio por mil vezes.",
+    "visual": {
+      "type": "mermaid",
+      "payload": "flowchart LR\n  G[\"g ou L (Base)\"] -->|\"× 1.000 (10^3)\"| M[\"mg ou mL (10^-3)\"]\n  M -->|\"× 1.000 (10^3)\"| U[\"mcg ou mcL (10^-6)\"]\n  U -->|\"× 1.000 (10^3)\"| N[\"ng ou nL (10^-9)\"]",
+      "caption": "Cada degrau nas medidas clínicas multiplica ou divide por 1.000"
+    },
+    "keyAnchors": [
+      "Na notação científica ($N \\cdot 10^n$), o número da frente ($N$) precisa ficar sempre entre $1$ e $10$ (ex.: $4{,}5 \\times 10^6$, nunca $45 \\times 10^5$).",
+      "Multiplicou potências de $10$? Some os expoentes ($10^a \\cdot 10^b = 10^{a+b}$). Dividiu? Subtraia o de cima menos o de baixo ($10^a / 10^b = 10^{a-b}$).",
+      "Cada degrau de $\\text{g} \\to \\text{mg} \\to \\mu\\text{g}$ (ou $\\text{L} \\to \\text{mL} \\to \\mu\\text{L}$) multiplica por $1\\,000$. E guarde sempre: $1\\text{ cm}^3$ é igual a $1\\text{ mL}$."
+    ]
+  },
+  "mat-porcentagem-variacao": {
+    "topicId": "mat-porcentagem-variacao",
+    "subjectId": "matematica",
+    "title": "Porcentagem, Fatores Multiplicativos e Variação Percentual",
+    "practicalIntuition": "Do soro a $0{,}9\\%$ à queda da carga viral após um remédio, transformar porcentagem em um número multiplicador evita erros. Principalmente quando há aumentos ou quedas seguidas.",
+    "visual": {
+      "type": "mermaid",
+      "payload": "flowchart TD\n  V[\"Valor Inicial\"] -->|\"Sobe p%\"| A[\"Multiplica por (1 + p/100)\"]\n  V -->|\"Cai p%\"| R[\"Multiplica por (1 - p/100)\"]\n  A -->|\"Várias vezes\"| S[\"Multiplique os fatores\"]\n  R -->|\"Várias vezes\"| S",
+      "caption": "Como usar multiplicadores rápidos em aumentos e quedas seguidas"
+    },
+    "keyAnchors": [
+      "Subir $25\\%$ é multiplicar por $1{,}25$ ($1 + 0{,}25$). Cair $20\\%$ é multiplicar por $0{,}80$ ($1 - 0{,}20$).",
+      "Em quedas ou aumentos seguidos, multiplique os fatores — nunca some nem subtraia as porcentagens direto.",
+      "Para descobrir o valor original antes de uma queda de $20\\%$, divida o valor final por $0{,}80$ (não some $20\\%$ em cima do final)."
+    ]
+  },
+  "mat-equacoes-sistemas-basicos": {
+    "topicId": "mat-equacoes-sistemas-basicos",
+    "subjectId": "matematica",
+    "title": "Álgebra Básica, Equações de 1º/2º Grau e Sistemas Lineares",
+    "practicalIntuition": "Descobrir quanto falta em uma fórmula de diluição ($C_1 V_1 = C_2 V_2$) ou misturar dois soros diferentes fica bem mais fácil quando você organiza os valores desconhecidos (incógnitas) em equações passo a passo.",
+    "visual": {
+      "type": "mermaid",
+      "payload": "flowchart TD\n  E[\"Problema Clínico\"] --> G1[\"1º Grau: ax + b = 0\"]\n  E --> G2[\"2º Grau: ax² + bx + c = 0\"]\n  E --> S[\"Sistema 2x2: 2 letras\"]\n  G1 -->|\"Deixar x sozinho\"| R[\"1 Resposta\"]\n  G2 -->|\"Bhaskara (Δ)\"| R2[\"Até 2 Respostas\"]\n  S -->|\"Trocar uma na outra\"| R",
+      "caption": "Qual conta escolher quando falta descobrir um ou dois números"
+    },
+    "keyAnchors": [
+      "Para deixar o $x$ sozinho em $A \\cdot x = B$, quem estava multiplicando passa para o outro lado dividindo ($x = B \\div A$).",
+      "Na equação com $x^2$, olhe o $\\Delta = b^2 - 4ac$: se $\\Delta > 0$ há $2$ respostas; se $\\Delta = 0$ há $1$ resposta; se $\\Delta < 0$ não há resposta real.",
+      "Em misturas com dois soros ($x$ e $y$), monte $2$ linhas: uma soma os volumes ($x + y = V_{\\text{total}}$) e a outra soma o sal de cada um."
+    ]
+  },
+  "mat-funcao-afim-geometria-medidas": {
+    "topicId": "mat-funcao-afim-geometria-medidas",
+    "subjectId": "matematica",
+    "title": "Função Afim (1º Grau), Escalas e Geometria Básica (Áreas e Volumes)",
+    "practicalIntuition": "Aparelhos de exame leem resultados seguindo retas simples ($y = ax + b$), e microscópios aumentam imagens usando escalas. Além disso, tubos e seringas redondas pedem o cálculo do volume do cilindro.",
+    "visual": {
+      "type": "chart",
+      "chartKind": "line",
+      "xLabel": "Concentração (mg/L)",
+      "yLabel": "Leitura do Aparelho",
+      "seriesName": "Reta do Exame",
+      "data": [
+        {
+          "x": 0,
+          "y": 0.05
+        },
+        {
+          "x": 2,
+          "y": 0.25
+        },
+        {
+          "x": 4,
+          "y": 0.45
+        },
+        {
+          "x": 6,
+          "y": 0.65
+        },
+        {
+          "x": 8,
+          "y": 0.85
+        }
+      ],
+      "caption": "Linha reta de exame: começa em 0,05 e sobe 0,10 a cada 1 mg/L"
+    },
+    "keyAnchors": [
+      "Na reta $f(x) = ax + b$, o número $b$ é onde tudo começa ($x = 0$), e $a$ é quanto sobe ou desce a cada passo ($\\frac{\\Delta y}{\\Delta x}$).",
+      "Na escala $E = \\frac{\\text{desenho}}{\\text{real}}$, comprimentos multiplicam por $k$, áreas por $k^2$ e volumes por $k^3$.",
+      "O volume de tubo ou seringa redonda (cilindro) é $V = \\pi r^2 h$ (área da base $\\times$ altura). Lembre que $1\\text{ cm}^3 = 1\\text{ mL}$."
+    ]
+  },
+  "mat-razao-proporcao": {
+    "topicId": "mat-razao-proporcao",
+    "subjectId": "matematica",
+    "title": "Razão, Proporção e Regra de Três (Dosagem e Diluição Clínica)",
+    "practicalIntuition": "Saber quantos $\\text{mL}$ puxar da ampola ou calcular o gotejamento do soro pede regra de três. O segredo é ver se as duas medidas andam juntas (sobe uma, sobe a outra) ou ao contrário.",
+    "visual": {
+      "type": "mermaid",
+      "payload": "flowchart TD\n  R[\"Regra de Três\"] --> D[\"Direta (sobe e sobe)\"]\n  R --> I[\"Inversa (sobe e cai)\"]\n  D -->|\"Ex.: mais peso -> mais remedio\"| C1[\"Multiplica em X\"]\n  I -->|\"Ex.: soro mais rapido -> menos horas\"| C2[\"Multiplica em linha\"]",
+      "caption": "Como saber se multiplica cruzado ou em linha reta na regra de três"
+    },
+    "keyAnchors": [
+      "Se aumentar um lado aumenta o outro (direta), multiplique em X. Se aumentar um lado diminui o outro (inversa), multiplique em linha.",
+      "Em diluição, escrever $1:10$ significa $1$ parte da amostra misturada com $9$ partes de água (somando $10$ partes ao todo).",
+      "Para achar quantas gotas normais caem por minuto ($20\\text{ gotas/mL}$), use $G = \\frac{V_{\\text{mL}}}{3 \\cdot t_{\\text{h}}}$."
+    ]
+  },
+  "mat-exponencial-logaritmo": {
+    "topicId": "mat-exponencial-logaritmo",
+    "subjectId": "matematica",
+    "title": "Funções Exponenciais e Logarítmicas (Meia-Vida e pH)",
+    "practicalIntuition": "Bactérias dobram de quantidade a cada ciclo, e remédios caem pela metade a cada meia-vida ($t_{1/2}$). Os logaritmos fazem a conta ao contrário para medir números gigantes ou minúsculos, como o $\\text{pH}$.",
+    "visual": {
+      "type": "chart",
+      "chartKind": "line",
+      "xLabel": "Etapas de meia-vida (t / t1/2)",
+      "yLabel": "Quanto ainda sobra (%)",
+      "seriesName": "Remédio no sangue",
+      "data": [
+        {
+          "x": 0,
+          "y": 100
+        },
+        {
+          "x": 1,
+          "y": 50
+        },
+        {
+          "x": 2,
+          "y": 25
+        },
+        {
+          "x": 3,
+          "y": 12.5
+        },
+        {
+          "x": 4,
+          "y": 6.25
+        }
+      ],
+      "caption": "A cada meia-vida sobra metade do que havia antes (100% -> 50% -> 25% -> 12,5%)"
+    },
+    "keyAnchors": [
+      "A cada tempo de meia-vida ($t_{1/2}$), resta exatamente metade do remédio anterior: $C(t) = C_0 \\cdot (1/2)^{t/t_{1/2}}$.",
+      "Logaritmo é apenas descobrir o expoente: $\\log_{10}(x) = y$ significa $10^y = x$. Na base $10$, o $\\log$ conta quantos zeros existem.",
+      "No $\\text{pH} = -\\log_{10}[\\text{H}^+]$, cair $1$ ponto de $\\text{pH}$ multiplica a quantidade de ácido ($[\\text{H}^+]$) por $10$."
+    ]
+  },
+  "mat-estatistica-graficos": {
+    "topicId": "mat-estatistica-graficos",
+    "subjectId": "matematica",
+    "title": "Estatística Básica e Leitura de Gráficos/Exames",
+    "practicalIntuition": "Ler gráficos de glicose, calcular a média de lotes de exame e entender taxas de acerto (sensibilidade e especificidade) ajuda você a interpretar laudos clínicos sem cair em pegadinhas.",
+    "visual": {
+      "type": "chart",
+      "chartKind": "bar",
+      "xLabel": "Tempo após açúcar (min)",
+      "yLabel": "Glicose no sangue (mg/dL)",
+      "seriesName": "Exame de Glicose",
+      "data": [
+        {
+          "x": "0 min",
+          "y": 88
+        },
+        {
+          "x": "30 min",
+          "y": 148
+        },
+        {
+          "x": "60 min",
+          "y": 172
+        },
+        {
+          "x": "120 min",
+          "y": 124
+        }
+      ],
+      "caption": "Exemplo de leitura em barras: exame de curva glicêmica após beber açúcar"
+    },
+    "keyAnchors": [
+      "Média soma todos os números e divide pela quantidade. Mediana é o número bem do meio da lista ordenada (não se assusta com valores extremos).",
+      "Média ponderada dá peso maior para grupos maiores ($\\sum p_i x_i / \\sum p_i$). Nunca faça média simples de lotes de tamanhos diferentes.",
+      "Sensibilidade mede quantos doentes o teste acertou ($\\frac{VP}{VP+FN}$). Especificidade mede quantos sadios ele acertou ($\\frac{VN}{VN+FP}$)."
+    ]
+  },
+  "qui-solucoes-concentracao": {
+    "topicId": "qui-solucoes-concentracao",
+    "subjectId": "quimica",
+    "title": "Soluções e Concentração (Diluição de Fármacos e Soros)",
+    "practicalIntuition": "Quando colocamos mais água em um soro ou remédio, a quantidade de sal ou pó dentro dele não muda ($C_1 V_1 = C_2 V_2$). Já a força osmótica ($\\text{Osm} = i \\cdot M$) depende de quantos pedaços soltos cada molécula cria na água, decidindo se a célula murcha ou incha.",
+    "visual": {
+      "type": "mermaid",
+      "payload": "flowchart LR\n  S[\"Frasco Forte (C1, V1)\"] -->|\"Junta agua (mesmo sal)\"| D[\"Soro Diluido (C2, V2)\"]\n  D -->|\"NaCl (solta 2 ions)\"| O1[\"Puxa mais agua (2 x M)\"]\n  D -->|\"Glicose (fica inteira)\"| O2[\"Puxa menos agua (1 x M)\"]\n  O1 --> H[\"Tamanho do globulo vermelho\"]\n  O2 --> H",
+      "caption": "Na diluição a massa de soluto fica igual; sais que se partem em íons puxam mais água"
+    },
+    "keyAnchors": [
+      "Diluir com água mantém a mesma quantidade de soluto: $C_1 \\cdot V_1 = C_2 \\cdot V_2$. Use sempre a mesma unidade de volume nos dois lados.",
+      "Para achar molaridade ($\\text{mol/L}$): $M = \\frac{m_1}{MM \\cdot V}$ (com $V$ em litros). Para passar de $\\text{mol/L}$ para $\\text{g/L}$, multiplique pela massa molar ($MM$).",
+      "Sais se quebram em íons na água (ex.: $\\text{NaCl}$ solta $2$ peças, $\\text{Na}^+$ e $\\text{Cl}^-$). Por isso eles puxam mais água que açúcares de mesma molaridade."
+    ]
+  },
+  "qui-equilibrio-ph": {
+    "topicId": "qui-equilibrio-ph",
+    "subjectId": "quimica",
+    "title": "Equilíbrio Químico e pH (Sistema Tampão Sanguíneo)",
+    "practicalIntuition": "O sangue humano precisa ficar bem estável, entre $\\text{pH } 7{,}35$ e $7{,}45$. O tampão bicarbonato funciona como um amortecedor: os pulmões ajustam o gás carbônico ($\\text{CO}_2$) rápido e os rins controlam o bicarbonato ($\\text{HCO}_3^-$).",
+    "visual": {
+      "type": "mermaid",
+      "payload": "flowchart LR\n  CO2[\"CO2 + H2O (Pulmoes)\"] <--> H2CO3[\"H2CO3 (Acido)\"]\n  H2CO3 <--> IONS[\"H+ + HCO3- (Rins)\"]\n  H[\"Respirar devagar segura CO2\"] --> CO2\n  CO2 -->|\"Empurra para direita\"| AC[\"Mais H+ (pH cai)\"]\n  HV[\"Respirar rapido solta CO2\"] --> CO2\n  CO2 -->|\"Puxa para esquerda\"| AL[\"Menos H+ (pH sobe)\"]",
+      "caption": "Como o ritmo da respiração empurra o equilíbrio e muda o pH do sangue"
+    },
+    "keyAnchors": [
+      "A constante de equilíbrio $K_c = \\frac{[\\text{Produtos}]^p}{[\\text{Reagentes}]^r}$ divide produtos por reagentes (ignorando sólidos e líquidos puros) e só muda com a temperatura.",
+      "Em água a $25\\,^{\\circ}\\text{C}$: $\\text{pH} = -\\log_{10}[\\text{H}^+]$ e $\\text{pH} + \\text{pOH} = 14$. Cada $1$ ponto a menos no pH multiplica a acidez ($[\\text{H}^+]$) por $10$.",
+      "Segurar gás carbônico ($\\text{CO}_2$) gera mais $\\text{H}^+$ e baixa o pH (acidose). Respirar muito rápido elimina $\\text{CO}_2$, reduz $\\text{H}^+$ e sobe o pH (alcalose)."
+    ]
+  },
+  "qui-cinetica-enzimatica": {
+    "topicId": "qui-cinetica-enzimatica",
+    "subjectId": "quimica",
+    "title": "Cinética Química (Ação Enzimática)",
+    "practicalIntuition": "Enzimas são proteínas que aceleram reações do corpo abrindo um caminho mais fácil (menor energia de ativação, $E_a$), sem serem gastas no final. Mas, quando todas as enzimas ficam ocupadas com substrato ($[S]$ alto), a velocidade chega ao limite máximo ($V_{\\max}$).",
+    "visual": {
+      "type": "chart",
+      "chartKind": "line",
+      "xLabel": "Quantidade de Substrato [S] (mmol/L)",
+      "yLabel": "Velocidade inicial v0 (μmol/min)",
+      "seriesName": "Velocidade da Enzima",
+      "data": [
+        {
+          "x": 0,
+          "y": 0,
+          "label": "Zero substrato"
+        },
+        {
+          "x": 1,
+          "y": 33
+        },
+        {
+          "x": 2,
+          "y": 50,
+          "label": "Metade (Km)"
+        },
+        {
+          "x": 4,
+          "y": 67
+        },
+        {
+          "x": 8,
+          "y": 80
+        },
+        {
+          "x": 16,
+          "y": 89
+        },
+        {
+          "x": 32,
+          "y": 94,
+          "label": "Teto (Vmax)"
+        }
+      ],
+      "caption": "A velocidade sobe rápido no começo e depois estabiliza quando todas as enzimas estão ocupadas"
+    },
+    "keyAnchors": [
+      "Catalisadores (como enzimas) baixam a barreira de energia ($E_a$) para acelerar a reação. Eles não mudam o calor liberado ($\\Delta H$) nem o ponto final ($K_c$).",
+      "Na reação $a\\text{A} + b\\text{B} \\to c\\text{C}$, as velocidades individuais acompanham os números da fórmula balanceada: $\\frac{v_A}{a} = \\frac{v_B}{b} = \\frac{v_C}{c}$.",
+      "Na fórmula da velocidade $v = k[\\text{A}]^m[\\text{B}]^n$, os expoentes $m$ e $n$ precisam ser medidos em testes de laboratório, não copiados da receita."
+    ]
+  },
+  "qui-funcoes-organicas": {
+    "topicId": "qui-funcoes-organicas",
+    "subjectId": "quimica",
+    "title": "Funções Orgânicas em Biomoléculas",
+    "practicalIntuition": "O jeito como um remédio se dissolve no sangue ou entra nas células depende dos grupos químicos ligados ao esqueleto de carbono. Grupos que atraem água ($-\\text{OH}$, $-\\text{COOH}$, $-\\text{NH}_2$) facilitam a saída pela urina; cadeias só de carbono e hidrogênio preferem gorduras.",
+    "visual": {
+      "type": "mermaid",
+      "payload": "flowchart TD\n  B[\"Molecula ou Remedio\"] --> H[\"Gosta de agua: -OH, -COOH, -NH2\"]\n  B --> L[\"Gosta de gordura: Cadeias C-H\"]\n  H -->|\"Faz pontes com agua\"| W[\"Dissolve no sangue e sai na urina\"]\n  L -->|\"Sem carga polar\"| M[\"Atravessa membrana gordurosa\"]\n  H -->|\"Amina + Carboxila\"| P[\"Forma proteina (Amida)\"]\n  H -->|\"Carboxila + Alcool\"| E[\"Forma Ester (Gordura / Aspirina)\"]",
+      "caption": "Como os grupos químicos definem onde a molécula se dissolve e como ela se liga"
+    },
+    "keyAnchors": [
+      "Álcool tem $-\\text{OH}$ em carbono comum; fenol tem $-\\text{OH}$ grudado direto no anel aromático; éter tem oxigênio no meio de dois carbonos ($\\text{R}-\\text{O}-\\text{R}'$).",
+      "A ligação que costura aminoácidos para montar proteínas é uma amida ($-\\text{CONH}-$). Ela nasce quando uma carboxila ($-\\text{COOH}$) encontra uma amina ($-\\text{NH}_2$).",
+      "Carbono quiral é um carbono com $4$ vizinhos diferentes. Ele cria moléculas espelho (como luva esquerda e direita) que podem ter efeitos bem distintos no corpo."
+    ]
+  }
+}

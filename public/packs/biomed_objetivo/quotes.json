@@ -1,0 +1,62 @@
+[
+  {
+    "id": "bio-h-01",
+    "order": 0,
+    "placement": "home",
+    "text": "Dez minutos de foco hoje consolidam a base que vai sustentar toda a Biomedicina."
+  },
+  {
+    "id": "bio-h-02",
+    "order": 1,
+    "placement": "home",
+    "text": "Cada célula, reação e mecanismo revisado agora vira raciocínio clínico no futuro."
+  },
+  {
+    "id": "bio-h-03",
+    "order": 2,
+    "placement": "home",
+    "text": "Um bloco curto no trajeto vale muito mais do que esperar o dia perfeito para estudar."
+  },
+  {
+    "id": "bio-h-04",
+    "order": 3,
+    "placement": "home",
+    "text": "Constância calma vence qualquer conteúdo extenso: uma questão por vez."
+  },
+  {
+    "id": "bio-h-05",
+    "order": 4,
+    "placement": "home",
+    "text": "Retomar a base com método é construir segurança para o laboratório e para a clínica."
+  },
+  {
+    "id": "bio-e-01",
+    "order": 0,
+    "placement": "end_session",
+    "text": "Bateria concluída. O erro corrigido hoje é o conceito que não escapa amanhã."
+  },
+  {
+    "id": "bio-e-02",
+    "order": 1,
+    "placement": "end_session",
+    "text": "Mais um bloco fechado com firmeza. Sua sequência e sua base seguem mais fortes."
+  },
+  {
+    "id": "bio-e-03",
+    "order": 2,
+    "placement": "end_session",
+    "text": "Cada revisão concluída transforma teoria solta em diagnóstico claro."
+  },
+  {
+    "id": "bio-e-04",
+    "order": 3,
+    "placement": "end_session",
+    "text": "Excelente ritmo! Feche o celular tranquilo — o dever do bloco já foi cumprido."
+  },
+  {
+    "id": "bio-e-05",
+    "order": 4,
+    "placement": "end_session",
+    "text": "Passo a passo, a fisiologia, a bioquímica e os números ficam naturais."
+  }
+]

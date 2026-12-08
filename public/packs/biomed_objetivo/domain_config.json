@@ -1,0 +1,183 @@
+{
+  "packId": "biomed_objetivo",
+  "version": "1.0.0",
+  "title": "Estudos Biomed",
+  "targetSessionSeconds": 900,
+  "timeBudgetSlackFactor": 0.75,
+  "reviewRules": {
+    "microInterval": 5,
+    "macroInterval": 30,
+    "macroBatchSize": 15
+  },
+  "homeAppearance": {
+    "showMotivationalHeader": true,
+    "backgroundImage": null,
+    "backgroundOpacity": 0.15,
+    "backgroundBlendMode": "luminosity",
+    "defaultIncludeCalculations": false,
+    "fallbackEndQuote": "Sessão concluída. Constância diária constrói domínio em Biomedicina.",
+    "backgroundHex": "#FFF1F2",
+    "accentHex": "#BE123C",
+    "surfaceBorderHex": "#FECDD3"
+  },
+  "subjects": {
+    "biologia": {
+      "name": "Biologia",
+      "primaryHex": "#0D9488",
+      "surfaceHex": "#F0FDFA",
+      "borderHex": "#99F6E4",
+      "textOnSurfaceHex": "#115E59"
+    },
+    "quimica": {
+      "name": "Química",
+      "primaryHex": "#7C3AED",
+      "surfaceHex": "#F5F3FF",
+      "borderHex": "#DDD6FE",
+      "textOnSurfaceHex": "#5B21B6"
+    },
+    "matematica": {
+      "name": "Matemática",
+      "primaryHex": "#0047AB",
+      "surfaceHex": "#EFF6FF",
+      "borderHex": "#BFDBFE",
+      "textOnSurfaceHex": "#1E3A8A"
+    }
+  },
+  "curriculum": {
+    "unlockThreshold": 0.75,
+    "focusSingleTopic": false,
+    "topics": [
+      {
+        "topicId": "mat-aritmetica-fracoes-decimais",
+        "order": 1,
+        "stage": "Fase 1 — Fundamentos",
+        "prerequisites": []
+      },
+      {
+        "topicId": "bio-citologia-membrana",
+        "order": 2,
+        "stage": "Fase 1 — Fundamentos",
+        "prerequisites": []
+      },
+      {
+        "topicId": "mat-potenciacao-notacao-unidades",
+        "order": 3,
+        "stage": "Fase 1 — Fundamentos",
+        "prerequisites": ["mat-aritmetica-fracoes-decimais"]
+      },
+      {
+        "topicId": "mat-porcentagem-variacao",
+        "order": 4,
+        "stage": "Fase 2 — Base Quantitativa e Celular",
+        "prerequisites": ["mat-aritmetica-fracoes-decimais"]
+      },
+      {
+        "topicId": "bio-metabolismo-energetico",
+        "order": 5,
+        "stage": "Fase 2 — Base Quantitativa e Celular",
+        "prerequisites": ["bio-citologia-membrana"]
+      },
+      {
+        "topicId": "mat-razao-proporcao",
+        "order": 6,
+        "stage": "Fase 2 — Base Quantitativa e Celular",
+        "prerequisites": [
+          "mat-aritmetica-fracoes-decimais",
+          "mat-potenciacao-notacao-unidades"
+        ]
+      },
+      {
+        "topicId": "mat-equacoes-sistemas-basicos",
+        "order": 7,
+        "stage": "Fase 3 — Álgebra e Química Estrutural",
+        "prerequisites": [
+          "mat-aritmetica-fracoes-decimais",
+          "mat-razao-proporcao"
+        ]
+      },
+      {
+        "topicId": "qui-funcoes-organicas",
+        "order": 8,
+        "stage": "Fase 3 — Álgebra e Química Estrutural",
+        "prerequisites": ["bio-citologia-membrana"]
+      },
+      {
+        "topicId": "mat-funcao-afim-geometria-medidas",
+        "order": 9,
+        "stage": "Fase 3 — Álgebra e Química Estrutural",
+        "prerequisites": [
+          "mat-equacoes-sistemas-basicos",
+          "mat-potenciacao-notacao-unidades"
+        ]
+      },
+      {
+        "topicId": "qui-solucoes-concentracao",
+        "order": 10,
+        "stage": "Fase 4 — Soluções, Genética, Logs e Dados",
+        "prerequisites": [
+          "bio-citologia-membrana",
+          "mat-potenciacao-notacao-unidades",
+          "mat-porcentagem-variacao",
+          "mat-equacoes-sistemas-basicos"
+        ]
+      },
+      {
+        "topicId": "bio-genetica-molecular",
+        "order": 11,
+        "stage": "Fase 4 — Soluções, Genética, Logs e Dados",
+        "prerequisites": [
+          "bio-citologia-membrana",
+          "qui-funcoes-organicas",
+          "mat-porcentagem-variacao"
+        ]
+      },
+      {
+        "topicId": "mat-exponencial-logaritmo",
+        "order": 12,
+        "stage": "Fase 4 — Soluções, Genética, Logs e Dados",
+        "prerequisites": [
+          "mat-potenciacao-notacao-unidades",
+          "mat-equacoes-sistemas-basicos"
+        ]
+      },
+      {
+        "topicId": "mat-estatistica-graficos",
+        "order": 13,
+        "stage": "Fase 4 — Soluções, Genética, Logs e Dados",
+        "prerequisites": [
+          "mat-porcentagem-variacao",
+          "mat-funcao-afim-geometria-medidas"
+        ]
+      },
+      {
+        "topicId": "qui-equilibrio-ph",
+        "order": 14,
+        "stage": "Fase 5 — Integração Biomédica",
+        "prerequisites": [
+          "qui-solucoes-concentracao",
+          "mat-exponencial-logaritmo"
+        ]
+      },
+      {
+        "topicId": "qui-cinetica-enzimatica",
+        "order": 15,
+        "stage": "Fase 5 — Integração Biomédica",
+        "prerequisites": [
+          "qui-solucoes-concentracao",
+          "bio-metabolismo-energetico",
+          "mat-exponencial-logaritmo"
+        ]
+      },
+      {
+        "topicId": "bio-fisiologia-humana",
+        "order": 16,
+        "stage": "Fase 5 — Integração Biomédica",
+        "prerequisites": [
+          "bio-metabolismo-energetico",
+          "qui-equilibrio-ph",
+          "mat-estatistica-graficos"
+        ]
+      }
+    ]
+  }
+}

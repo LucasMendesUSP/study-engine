@@ -1,0 +1,519 @@
+{
+  "bio-citologia-membrana": {
+    "topicId": "bio-citologia-membrana",
+    "subjectId": "biologia",
+    "topicTitle": "Citologia e Transporte de Membrana",
+    "formulas": [
+      {
+        "label": "Primeira Lei de Fick (Difusão)",
+        "latex": "J = -D \\frac{\\Delta C}{\\Delta x}",
+        "variablesNote": "J = velocidade com que a substância atravessa a membrana; D = facilidade de passagem; ΔC = diferença de concentração entre os dois lados; Δx = espessura da membrana"
+      },
+      {
+        "label": "Pressão Osmótica de van't Hoff",
+        "latex": "\\Pi = i \\cdot M \\cdot R \\cdot T",
+        "variablesNote": "Π = força que puxa a água (pressão osmótica); i = quantas partículas cada molécula solta na água; M = concentração em mol/L; R = constante fixa dos gases; T = temperatura em Kelvin"
+      },
+      {
+        "label": "Osmolaridade da Solução",
+        "latex": "\\text{Osm} = i \\cdot M",
+        "variablesNote": "Osm = total de partículas dissolvidas por litro que puxam água; i = partículas liberadas por molécula; M = concentração em mol/L"
+      },
+      {
+        "label": "Relação Superfície/Volume Celular",
+        "latex": "\\frac{A}{V} = \\frac{3}{r}",
+        "variablesNote": "A = área da casca (membrana) da célula; V = volume interno; r = raio da célula (células menores trocam substâncias com mais facilidade)"
+      }
+    ]
+  },
+  "bio-metabolismo-energetico": {
+    "topicId": "bio-metabolismo-energetico",
+    "subjectId": "biologia",
+    "topicTitle": "Metabolismo Energético (Respiração e Fermentação)",
+    "formulas": [
+      {
+        "label": "Respiração Celular Aeróbica Global",
+        "latex": "\\ce{C6H12O6 + 6 O2 -> 6 CO2 + 6 H2O}",
+        "variablesNote": "C6H12O6 = glicose (açúcar); O2 = gás oxigênio; CO2 = gás carbônico; H2O = água. Gera cerca de 30 a 32 moléculas de energia (ATP)"
+      },
+      {
+        "label": "Fermentação Lática",
+        "latex": "\\ce{C6H12O6 -> 2 C3H6O3}",
+        "variablesNote": "C6H12O6 = glicose; C3H6O3 = ácido lático (lactato). Funciona sem oxigênio e gera só 2 ATP por glicose"
+      },
+      {
+        "label": "Hidrólise do ATP",
+        "latex": "\\ce{ATP + H2O -> ADP + P_i}",
+        "variablesNote": "ATP = bateria carregada da célula; H2O = água; ADP = bateria descarregada; Pi = fosfato solto. Essa quebra libera energia para a célula trabalhar"
+      },
+      {
+        "label": "Rendimento Energético Relativo",
+        "latex": "\\eta = \\frac{E_{\\text{ATP}}}{E_{\\text{glicose}}} \\times 100\\%",
+        "variablesNote": "η = porcentagem de energia aproveitada; E_ATP = energia guardada nos ATPs; E_glicose = energia total que existia na glicose"
+      }
+    ]
+  },
+  "bio-genetica-molecular": {
+    "topicId": "bio-genetica-molecular",
+    "subjectId": "biologia",
+    "topicTitle": "Genética Básica e Biologia Molecular",
+    "formulas": [
+      {
+        "label": "Regra do E (Eventos Independentes)",
+        "latex": "P(A \\cap B) = P(A) \\cdot P(B)",
+        "variablesNote": "P(A) = chance de A acontecer; P(B) = chance de B acontecer; ∩ significa acontecerem os dois juntos (multiplica as chances)"
+      },
+      {
+        "label": "Regra do OU (Eventos Mutuamente Exclusivos)",
+        "latex": "P(A \\cup B) = P(A) + P(B) - P(A \\cap B)",
+        "variablesNote": "∪ significa acontecer A ou B. Se A e B não podem acontecer juntos, basta somar P(A) + P(B)"
+      },
+      {
+        "label": "Relação de Chargaff (DNA Dupla Fita)",
+        "latex": "\\%\\text{A} = \\%\\text{T}, \\quad \\%\\text{C} = \\%\\text{G}",
+        "variablesNote": "No DNA de fita dupla, A (adenina) sempre faz par com T (timina), e C (citosina) sempre faz par com G (guanina). Por isso têm porcentagens iguais"
+      },
+      {
+        "label": "Equilíbrio de Hardy-Weinberg",
+        "latex": "p^2 + 2pq + q^2 = 1",
+        "variablesNote": "p = frequência do gene dominante (A); q = frequência do recessivo (a), com p + q = 1; p^2 = AA; 2pq = Aa; q^2 = aa"
+      },
+      {
+        "label": "Amplificação na PCR",
+        "latex": "N = N_0 \\cdot 2^n",
+        "variablesNote": "N = quantidade final de cópias de DNA; N0 = quantidade no começo; n = número de rodadas do exame (a cada rodada o DNA dobra)"
+      }
+    ]
+  },
+  "bio-fisiologia-humana": {
+    "topicId": "bio-fisiologia-humana",
+    "subjectId": "biologia",
+    "topicTitle": "Fisiologia Humana (Circulatório e Imunológico)",
+    "formulas": [
+      {
+        "label": "Débito Cardíaco",
+        "latex": "DC = FC \\cdot VS",
+        "variablesNote": "DC = volume total de sangue bombeado em 1 minuto (mL/min ou L/min); FC = batimentos do coração por minuto (bpm); VS = sangue empurrado em 1 batida (mL)"
+      },
+      {
+        "label": "Pressão Arterial Média (PAM)",
+        "latex": "PAM = PAD + \\frac{PAS - PAD}{3}",
+        "variablesNote": "PAM = pressão média nos vasos; PAS = pressão máxima quando o coração aperta (mmHg); PAD = pressão mínima quando o coração relaxa (mmHg)"
+      },
+      {
+        "label": "Hematócrito",
+        "latex": "\\text{Ht} = \\frac{V_{\\text{hemácias}}}{V_{\\text{sangue total}}} \\times 100\\%",
+        "variablesNote": "Ht = porcentagem do sangue ocupada pelos glóbulos vermelhos; V_hemácias = volume dessas células; V_sangue total = volume da amostra inteira"
+      },
+      {
+        "label": "Fluxo Sanguíneo e Resistência Vascular",
+        "latex": "Q = \\frac{\\Delta P}{R}",
+        "variablesNote": "Q = volume de sangue passando pelo vaso; ΔP = diferença de pressão empurrando o sangue; R = resistência (aperto ou estreitamento do vaso)"
+      }
+    ]
+  },
+  "mat-aritmetica-fracoes-decimais": {
+    "topicId": "mat-aritmetica-fracoes-decimais",
+    "subjectId": "matematica",
+    "topicTitle": "Aritmética Fundamental, Frações e Números Decimais",
+    "formulas": [
+      {
+        "label": "Adição e Subtração de Frações",
+        "latex": "\\frac{a}{b} \\pm \\frac{c}{d} = \\frac{ad \\pm bc}{bd}",
+        "variablesNote": "a,c = números de cima (numeradores); b,d = números de baixo (denominadores). Para somar ou subtrair, é preciso igualar a parte de baixo antes"
+      },
+      {
+        "label": "Multiplicação de Frações",
+        "latex": "\\frac{a}{b} \\cdot \\frac{c}{d} = \\frac{ac}{bd}",
+        "variablesNote": "Multiplique direto o de cima pelo de cima (a × c) e o de baixo pelo de baixo (b × d)"
+      },
+      {
+        "label": "Divisão de Frações",
+        "latex": "\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\cdot \\frac{d}{c}",
+        "variablesNote": "Repita a primeira fração como está e multiplique pela segunda invertida (de ponta-cabeça, com c diferente de zero)"
+      },
+      {
+        "label": "Fração Equivalente e Simplificação",
+        "latex": "\\frac{a \\cdot k}{b \\cdot k} = \\frac{a}{b}",
+        "variablesNote": "Multiplicar ou dividir o número de cima (a) e o de baixo (b) pelo mesmo número k não muda o valor da fração"
+      }
+    ]
+  },
+  "mat-potenciacao-notacao-unidades": {
+    "topicId": "mat-potenciacao-notacao-unidades",
+    "subjectId": "matematica",
+    "topicTitle": "Potenciação, Notação Científica e Conversão de Unidades (SI)",
+    "formulas": [
+      {
+        "label": "Produto de Potências de Mesma Base",
+        "latex": "10^a \\cdot 10^b = 10^{a+b}",
+        "variablesNote": "Quando multiplica potências de 10, mantenha o 10 e apenas some os números pequenos de cima (a + b)"
+      },
+      {
+        "label": "Quociente de Potências de Mesma Base",
+        "latex": "\\frac{10^a}{10^b} = 10^{a-b}",
+        "variablesNote": "Quando divide potências de 10, mantenha o 10 e subtraia o expoente de cima menos o de baixo (a - b)"
+      },
+      {
+        "label": "Potência de Potência",
+        "latex": "(10^a)^b = 10^{a \\cdot b}",
+        "variablesNote": "Quando tem um expoente fora dos parênteses, multiplique os dois expoentes (a × b)"
+      },
+      {
+        "label": "Expoente Negativo",
+        "latex": "10^{-n} = \\frac{1}{10^n}",
+        "variablesNote": "Sinal de menos no expoente (-n) indica casas depois da vírgula (ex.: 10^-3 = 1 / 1.000 = 0,001)"
+      },
+      {
+        "label": "Forma Padrão da Notação Científica",
+        "latex": "N \\cdot 10^n, \\quad 1 \\le |N| < 10",
+        "variablesNote": "N = número na frente (precisa ficar entre 1 e 9,99...); n = quantas casas a vírgula andou"
+      },
+      {
+        "label": "Conversões Clínicas no Sistema Internacional (SI)",
+        "latex": "1\\text{ g} = 10^3\\text{ mg} = 10^6\\,\\mu\\text{g} \\quad ; \\quad 1\\text{ L} = 10^3\\text{ mL} = 10^6\\,\\mu\\text{L}",
+        "variablesNote": "10^3 = 1.000 e 10^6 = 1.000.000. Guarde também que 1 mL é exatamente igual a 1 cm³ (e 1.000 mL = 1 L)"
+      }
+    ]
+  },
+  "mat-porcentagem-variacao": {
+    "topicId": "mat-porcentagem-variacao",
+    "subjectId": "matematica",
+    "topicTitle": "Porcentagem, Fatores Multiplicativos e Variação Percentual",
+    "formulas": [
+      {
+        "label": "Definição de Porcentagem",
+        "latex": "p\\% = \\frac{p}{100}",
+        "variablesNote": "p% significa 'p partes a cada 100'. Por exemplo, 0,9% = 0,9 ÷ 100 = 0,009"
+      },
+      {
+        "label": "Fator de Aumento Percentual",
+        "latex": "V_f = V_i \\cdot (1 + i)",
+        "variablesNote": "Vf = valor final; Vi = valor no começo; i = taxa decimal (p ÷ 100). Ex.: subir 25% é multiplicar por 1,25"
+      },
+      {
+        "label": "Fator de Redução Percentual",
+        "latex": "V_f = V_i \\cdot (1 - i)",
+        "variablesNote": "Vf = valor final; Vi = valor no começo; i = taxa decimal (p ÷ 100). Ex.: cair 20% é multiplicar por 0,80"
+      },
+      {
+        "label": "Variação Percentual Relativa",
+        "latex": "\\Delta\\% = \\frac{V_f - V_i}{V_i} \\times 100\\%",
+        "variablesNote": "Vf = valor final; Vi = valor inicial. Subtraia os dois e divida sempre pelo valor do começo (Vi)"
+      },
+      {
+        "label": "Fator Acumulado em Variações Sucessivas",
+        "latex": "F_{\\text{total}} = (1 \\pm i_1)(1 \\pm i_2)\\cdots(1 \\pm i_k)",
+        "variablesNote": "F_total = multiplicador geral quando há várias mudanças seguidas; multiplique os fatores de cada etapa entre si"
+      }
+    ]
+  },
+  "mat-equacoes-sistemas-basicos": {
+    "topicId": "mat-equacoes-sistemas-basicos",
+    "subjectId": "matematica",
+    "topicTitle": "Álgebra Básica, Equações de 1º/2º Grau e Sistemas Lineares",
+    "formulas": [
+      {
+        "label": "Equação do 1º Grau",
+        "latex": "ax + b = 0 \\implies x = -\\frac{b}{a}",
+        "variablesNote": "x = valor que queremos descobrir; a,b = números conhecidos (a diferente de 0). Passe b trocando sinal e a dividindo"
+      },
+      {
+        "label": "Fórmula de Bhaskara (Equação do 2º Grau)",
+        "latex": "x = \\frac{-b \\pm \\sqrt{\\Delta}}{2a}",
+        "variablesNote": "Acha os valores de x na equação ax² + bx + c = 0; ± significa fazer uma conta com + e outra com -"
+      },
+      {
+        "label": "Discriminante (Delta)",
+        "latex": "\\Delta = b^2 - 4ac",
+        "variablesNote": "Δ > 0 dá duas respostas; Δ = 0 dá uma resposta só; se Δ < 0 não existe resposta real"
+      },
+      {
+        "label": "Soma e Produto das Raízes",
+        "latex": "S = x_1 + x_2 = -\\frac{b}{a}, \\quad P = x_1 \\cdot x_2 = \\frac{c}{a}",
+        "variablesNote": "S = soma das duas respostas (x1 + x2); P = multiplicação das duas respostas (x1 × x2) para conferir rápido"
+      },
+      {
+        "label": "Sistema Linear 2×2",
+        "latex": "\\begin{cases} a_1 x + b_1 y = c_1 \\\\ a_2 x + b_2 y = c_2 \\end{cases}",
+        "variablesNote": "x e y = duas quantidades desconhecidas (ex.: dois frascos de soro). Isole uma letra na 1ª linha e troque na 2ª"
+      }
+    ]
+  },
+  "mat-funcao-afim-geometria-medidas": {
+    "topicId": "mat-funcao-afim-geometria-medidas",
+    "subjectId": "matematica",
+    "topicTitle": "Função Afim (1º Grau), Escalas e Geometria Básica (Áreas e Volumes)",
+    "formulas": [
+      {
+        "label": "Função Afim (1º Grau)",
+        "latex": "f(x) = ax + b",
+        "variablesNote": "x = valor de entrada (ex.: tempo); a = ritmo de subida ou descida por passo; b = ponto de partida quando x = 0"
+      },
+      {
+        "label": "Coeficiente Angular da Reta",
+        "latex": "a = \\frac{\\Delta y}{\\Delta x} = \\frac{y_2 - y_1}{x_2 - x_1}",
+        "variablesNote": "a = ritmo da reta; Δy = quanto subiu na vertical; Δx = quanto andou na horizontal entre dois pontos"
+      },
+      {
+        "label": "Escala Linear (Microscopia e Imagens)",
+        "latex": "E = \\frac{d_{\\text{imagem}}}{D_{\\text{real}}}",
+        "variablesNote": "E = quantas vezes ampliou ou reduziu; d_imagem = tamanho no desenho; D_real = tamanho verdadeiro (use E² para área e E³ para volume)"
+      },
+      {
+        "label": "Área do Círculo",
+        "latex": "A = \\pi r^2",
+        "variablesNote": "A = área da tampa redonda; π ≈ 3,14; r = raio (metade da largura/diâmetro do círculo)"
+      },
+      {
+        "label": "Volume do Cilindro",
+        "latex": "V = \\pi r^2 h",
+        "variablesNote": "V = volume que cabe no tubo ou seringa; π ≈ 3,14; r = raio da base redonda; h = altura ou comprimento"
+      },
+      {
+        "label": "Volume do Paralelepípedo Reto",
+        "latex": "V = a \\cdot b \\cdot c",
+        "variablesNote": "V = volume da caixa; a, b, c = largura, comprimento e altura multiplicados entre si"
+      }
+    ]
+  },
+  "mat-razao-proporcao": {
+    "topicId": "mat-razao-proporcao",
+    "subjectId": "matematica",
+    "topicTitle": "Razão, Proporção e Regra de Três (Dosagem e Diluição Clínica)",
+    "formulas": [
+      {
+        "label": "Proporção Direta",
+        "latex": "\\frac{a}{b} = \\frac{c}{d} \\implies a \\cdot d = b \\cdot c",
+        "variablesNote": "Quando uma medida cresce e a outra cresce junto na mesma proporção, basta multiplicar cruzado em X"
+      },
+      {
+        "label": "Proporção Inversa",
+        "latex": "a \\cdot b = c \\cdot d",
+        "variablesNote": "Quando um lado dobra e o outro cai pela metade (ex.: velocidade e tempo), multiplique em linha reta"
+      },
+      {
+        "label": "Dose Total por Peso Corporal",
+        "latex": "D_{\\text{total}} = d_{\\text{kg}} \\cdot m_{\\text{paciente}}",
+        "variablesNote": "D_total = dose inteira do paciente; d_kg = quantos mg dar por cada kg; m_paciente = peso da pessoa em kg"
+      },
+      {
+        "label": "Gotejamento em Macrogotas",
+        "latex": "G = \\frac{V_{\\text{mL}}}{3 \\cdot t_{\\text{h}}}",
+        "variablesNote": "G = gotas por minuto; V_mL = volume do soro em mL; t_h = tempo em horas (vale para equipo comum de 20 gotas/mL)"
+      },
+      {
+        "label": "Fator de Diluição (Simples e Seriada)",
+        "latex": "FD = \\frac{V_{\\text{final}}}{V_{\\text{alíquota}}} \\quad ; \\quad FD_{\\text{total}} = FD_1 \\cdot FD_2 \\cdots FD_k",
+        "variablesNote": "FD = quantas vezes o líquido foi diluído (volume final ÷ volume puxado). Em diluições seguidas, multiplique os fatores"
+      }
+    ]
+  },
+  "mat-exponencial-logaritmo": {
+    "topicId": "mat-exponencial-logaritmo",
+    "subjectId": "matematica",
+    "topicTitle": "Funções Exponenciais e Logarítmicas (Meia-Vida e pH)",
+    "formulas": [
+      {
+        "label": "Decaimento Plasmático por Meia-Vida",
+        "latex": "C(t) = C_0 \\cdot \\left(\\frac{1}{2}\\right)^{\\frac{t}{t_{1/2}}}",
+        "variablesNote": "C(t) = remédio que sobra no sangue; C0 = quantidade inicial; t = tempo que passou; t1/2 = tempo para cair pela metade"
+      },
+      {
+        "label": "Crescimento Exponencial Bacteriano",
+        "latex": "N(t) = N_0 \\cdot 2^{\\frac{t}{T}}",
+        "variablesNote": "N(t) = bactérias no final; N0 = bactérias no começo; t = tempo total; T = tempo que a bactéria leva para dobrar"
+      },
+      {
+        "label": "Definição de Logaritmo",
+        "latex": "\\log_b(x) = y \\iff b^y = x",
+        "variablesNote": "y = expoente que você precisa colocar em cima da base b para chegar no número x"
+      },
+      {
+        "label": "Propriedades Operatórias dos Logaritmos",
+        "latex": "\\log(a \\cdot b) = \\log a + \\log b \\quad ; \\quad \\log\\left(\\frac{a}{b}\\right) = \\log a - \\log b \\quad ; \\quad \\log(a^k) = k \\log a",
+        "variablesNote": "Multiplicação dentro do log vira soma; divisão vira subtração; e o expoente k pula para frente multiplicando"
+      },
+      {
+        "label": "Escala Logarítmica de pH",
+        "latex": "\\text{pH} = -\\log_{10}[\\text{H}^+] = \\log_{10}\\left(\\frac{1}{[\\text{H}^+]}\\right)",
+        "variablesNote": "pH = escala de acidez; [H+] = quantidade de íons ácidos (mol/L). Se [H+] = 10^-n, então o pH é exatamente n"
+      }
+    ]
+  },
+  "mat-estatistica-graficos": {
+    "topicId": "mat-estatistica-graficos",
+    "subjectId": "matematica",
+    "topicTitle": "Estatística Básica e Leitura de Gráficos/Exames",
+    "formulas": [
+      {
+        "label": "Média Aritmética Simples",
+        "latex": "\\bar{x} = \\frac{1}{n} \\sum_{i=1}^{n} x_i",
+        "variablesNote": "x̄ = média; soma todos os valores medidos (x_i) e divide pela quantidade total de medidas (n)"
+      },
+      {
+        "label": "Média Aritmética Ponderada",
+        "latex": "\\bar{x}_p = \\frac{\\sum p_i \\cdot x_i}{\\sum p_i}",
+        "variablesNote": "Multiplique cada valor (x_i) pelo tamanho ou peso do grupo (p_i), some tudo e divida pela soma dos pesos"
+      },
+      {
+        "label": "Sensibilidade Diagnóstica",
+        "latex": "\\text{Sens} = \\frac{VP}{VP + FN}",
+        "variablesNote": "VP = doentes que o teste acertou; FN = doentes que o teste errou (deu negativo). Mede o acerto só nos doentes"
+      },
+      {
+        "label": "Especificidade Diagnóstica",
+        "latex": "\\text{Esp} = \\frac{VN}{VN + FP}",
+        "variablesNote": "VN = sadios que o teste acertou; FP = sadios que o teste deu positivo errado. Mede o acerto só nos sadios"
+      },
+      {
+        "label": "Taxa de Prevalência",
+        "latex": "P = \\frac{\\text{Casos Existentes}}{\\text{População Total}}",
+        "variablesNote": "P = fatia de pessoas com a doença em um momento, dividindo todos os casos atuais pela população inteira"
+      }
+    ]
+  },
+  "qui-solucoes-concentracao": {
+    "topicId": "qui-solucoes-concentracao",
+    "subjectId": "quimica",
+    "topicTitle": "Soluções, Diluição e Osmolaridade",
+    "formulas": [
+      {
+        "label": "Concentração Comum (Massa/Volume)",
+        "latex": "C = \\frac{m_1}{V}",
+        "variablesNote": "C = concentração em gramas por litro (g/L); m1 = massa do soluto (pó ou sal) em gramas; V = volume total do líquido em litros (L)"
+      },
+      {
+        "label": "Concentração em mol/L (Molaridade)",
+        "latex": "M = \\frac{n_1}{V} = \\frac{m_1}{MM \\cdot V}",
+        "variablesNote": "M = molaridade (mol/L); n1 = quantidade em mols; m1 = massa em gramas; MM = massa molar da substância (g/mol); V = volume em litros (L)"
+      },
+      {
+        "label": "Relação entre Concentração Comum e Molaridade",
+        "latex": "C = M \\cdot MM",
+        "variablesNote": "C = concentração em g/L; M = molaridade em mol/L; MM = peso de 1 mol da substância (massa molar em g/mol)"
+      },
+      {
+        "label": "Diluição de Soluções",
+        "latex": "C_1 \\cdot V_1 = C_2 \\cdot V_2 \\quad \\text{ou} \\quad M_1 \\cdot V_1 = M_2 \\cdot V_2",
+        "variablesNote": "C1 e V1 = concentração e volume antes de colocar água; C2 e V2 = concentração e volume depois de misturar mais água (use a mesma unidade para V1 e V2)"
+      },
+      {
+        "label": "Mistura de Soluções de Mesmo Soluto",
+        "latex": "C_f \\cdot V_f = C_1 \\cdot V_1 + C_2 \\cdot V_2",
+        "variablesNote": "Cf = concentração final; Vf = volume somado (V1 + V2); C1, V1 e C2, V2 = valores de cada frasco misturado"
+      },
+      {
+        "label": "Osmolaridade e Pressão Osmótica",
+        "latex": "\\text{Osm} = i \\cdot M \\quad \\text{e} \\quad \\Pi = i \\cdot M \\cdot R \\cdot T",
+        "variablesNote": "Osm = total de partículas que puxam água; Π = pressão osmótica; i = quantos pedaços a molécula solta na água; M = molaridade; R = constante fixa; T = temperatura em Kelvin"
+      }
+    ]
+  },
+  "qui-equilibrio-ph": {
+    "topicId": "qui-equilibrio-ph",
+    "subjectId": "quimica",
+    "topicTitle": "Equilíbrio Químico, pH e Sistema Tampão",
+    "formulas": [
+      {
+        "label": "Sistema Tampão Bicarbonato (Sanguíneo)",
+        "latex": "\\ce{CO2(g) + H2O(l) <=> H2CO3(aq) <=> H+(aq) + HCO3-(aq)}",
+        "variablesNote": "CO2 = gás carbônico controlado pelos pulmões; H2O = água; H2CO3 = ácido carbônico; H+ = acidez; HCO3- = bicarbonato controlado pelos rins"
+      },
+      {
+        "label": "Constante de Equilíbrio em Concentração (Kc)",
+        "latex": "K_c = \\frac{[C]^c [D]^d}{[A]^a [B]^b}",
+        "variablesNote": "Kc = número fixo do equilíbrio (só muda com a temperatura); [C],[D] = concentrações do que foi formado; [A],[B] = concentrações iniciais; letras pequenas viram expoentes"
+      },
+      {
+        "label": "Produto Iônico da Água (Kw a 25 °C)",
+        "latex": "K_w = [\\text{H}^+] \\cdot [\\text{OH}^-] = 1{,}0 \\times 10^{-14}",
+        "variablesNote": "[H+] = quantidade de íons ácidos; [OH-] = quantidade de íons básicos. Multiplicados na água a 25 °C dão sempre 10^-14"
+      },
+      {
+        "label": "Definição de pH e pOH",
+        "latex": "\\text{pH} = -\\log_{10}[\\text{H}^+] \\quad \\text{e} \\quad \\text{pOH} = -\\log_{10}[\\text{OH}^-]",
+        "variablesNote": "pH = escala de acidez; [H+] = concentração de H+ (mol/L). Se [H+] = 10^-n, o pH vale n; cair 1 no pH deixa 10 vezes mais ácido"
+      },
+      {
+        "label": "Soma pH + pOH (a 25 °C)",
+        "latex": "\\text{pH} + \\text{pOH} = 14",
+        "variablesNote": "pH = acidez; pOH = basicidade. A soma dos dois na água a 25 °C dá sempre 14"
+      },
+      {
+        "label": "Equação de Henderson-Hasselbalch (Tampão)",
+        "latex": "\\text{pH} = \\text{p}K_a + \\log_{10}\\left(\\frac{[\\text{A}^-]}{[\\text{HA}]}\\right)",
+        "variablesNote": "pKa = força natural do ácido fraco; [A-] = concentração da parte básica (ex.: bicarbonato HCO3-); [HA] = concentração do ácido fraco"
+      },
+      {
+        "label": "Lei da Diluição de Ostwald (Ácido Fraco)",
+        "latex": "K_a = \\frac{M \\cdot \\alpha^2}{1 - \\alpha} \\approx M \\cdot \\alpha^2",
+        "variablesNote": "Ka = força do ácido; M = concentração inicial em mol/L; α = fração que realmente soltou H+ (porcentagem dividida por 100)"
+      }
+    ]
+  },
+  "qui-cinetica-enzimatica": {
+    "topicId": "qui-cinetica-enzimatica",
+    "subjectId": "quimica",
+    "topicTitle": "Cinética Química e Enzimática",
+    "formulas": [
+      {
+        "label": "Velocidade Média de Consumo ou Formação",
+        "latex": "v_m = \\frac{|\\Delta[X]|}{\\Delta t}",
+        "variablesNote": "vm = rapidez média da reação; Δ[X] = quanto a concentração mudou; Δt = tempo que passou"
+      },
+      {
+        "label": "Relação Estequiométrica de Velocidades",
+        "latex": "v_{\\text{reação}} = \\frac{v_A}{a} = \\frac{v_B}{b} = \\frac{v_C}{c}",
+        "variablesNote": "vA, vB, vC = velocidade de cada substância; a, b, c = números que vão na frente delas na equação balanceada"
+      },
+      {
+        "label": "Lei de Velocidade (Cinética Experimental)",
+        "latex": "v = k \\cdot [A]^m \\cdot [B]^n",
+        "variablesNote": "v = rapidez da reação; k = número constante para aquela temperatura; [A],[B] = concentrações; m,n = expoentes achados em testes de bancada"
+      },
+      {
+        "label": "Equação de Michaelis-Menten (Cinética Enzimática)",
+        "latex": "v_0 = \\frac{V_{\\max} \\cdot [S]}{K_m + [S]}",
+        "variablesNote": "v0 = velocidade inicial da enzima; Vmax = velocidade teto (enzimas todas ocupadas); [S] = quanto há de substrato; Km = [S] onde a velocidade bate metade do teto"
+      },
+      {
+        "label": "Tempo de Meia-Vida (Cinética de 1ª Ordem)",
+        "latex": "t_{1/2} = \\frac{\\ln(2)}{k} \\approx \\frac{0{,}693}{k}",
+        "variablesNote": "t1/2 = tempo para cair pela metade (meia-vida); ln(2) ≈ 0,693; k = taxa de limpeza por hora (não depende da dose inicial)"
+      }
+    ]
+  },
+  "qui-funcoes-organicas": {
+    "topicId": "qui-funcoes-organicas",
+    "subjectId": "quimica",
+    "topicTitle": "Funções Orgânicas e Reações em Biomoléculas",
+    "formulas": [
+      {
+        "label": "Formação da Ligação Peptídica (Amida)",
+        "latex": "\\ce{R-COOH + H2N-R' -> R-CONH-R' + H2O}",
+        "variablesNote": "R e R' = pedaços de dois aminoácidos; R-COOH = ponta ácida; H2N-R' = ponta básica (amina). Juntam formando proteína (amida) e soltam 1 água (H2O)"
+      },
+      {
+        "label": "Esterificação e Hidrólise de Ésteres",
+        "latex": "\\ce{R-COOH + HO-R' <=> R-COO-R' + H2O}",
+        "variablesNote": "R-COOH = ácido carboxílico; HO-R' = álcool; R-COO-R' = éster (como gorduras ou aspirina); H2O = água (que pode quebrar o éster de volta)"
+      },
+      {
+        "label": "Ionização de Ácido Carboxílico (Caráter Ácido)",
+        "latex": "\\ce{R-COOH + H2O <=> R-COO- + H3O+}",
+        "variablesNote": "R-COOH = ácido orgânico neutro; R-COO- = forma com carga negativa (dissolve melhor na água no pH do sangue)"
+      },
+      {
+        "label": "Protonação de Amina (Caráter Básico)",
+        "latex": "\\ce{R-NH2 + H+ <=> R-NH3+}",
+        "variablesNote": "R-NH2 = amina neutra; H+ = acidez do meio; R-NH3+ = amina com carga positiva (fica presa no estômago ácido e sai fácil na água)"
+      },
+      {
+        "label": "Redução de Aldeído a Álcool Primário",
+        "latex": "\\ce{R-CHO + 2[H] -> R-CH2OH}",
+        "variablesNote": "R-CHO = aldeído; [H] = hidrogênios ganhos no fígado; R-CH2OH = álcool mais solúvel na água para ser eliminado"
+      }
+    ]
+  }
+}
